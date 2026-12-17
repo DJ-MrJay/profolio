@@ -4,7 +4,7 @@ import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import type { ReactNode } from "react";
-import { Github, ExternalLink } from "lucide-react";
+import { GitBranch, ExternalLink } from "lucide-react";
 import { TAG_LINKS } from "@/data/tag-links";
 
 type WorkItemProps = {
@@ -96,7 +96,7 @@ export default function WorkItem({
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 btn"
               >
-                <Github size={16} />
+                <GitBranch size={16} />
                 Code
               </a>
             )}

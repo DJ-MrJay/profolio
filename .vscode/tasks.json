@@ -11,6 +11,468 @@
 			],
 			"isBackground": true,
 			"problemMatcher": []
+		},
+		{
+			"label": "Check outdated dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"outdated"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Upgrade dependencies to latest",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"next@latest",
+				"react@latest",
+				"react-dom@latest",
+				"@radix-ui/react-accordion@latest",
+				"@radix-ui/react-slot@latest",
+				"class-variance-authority@latest",
+				"clsx@latest",
+				"framer-motion@latest",
+				"lucide-react@latest",
+				"motion@latest",
+				"next-themes@latest",
+				"nodemailer@latest",
+				"react-hook-form@latest",
+				"react-tooltip@latest",
+				"tailwind-merge@latest",
+				"&&",
+				"npm",
+				"install",
+				"-D",
+				"@eslint/eslintrc@latest",
+				"@tailwindcss/postcss@latest",
+				"@types/node@latest",
+				"@types/nodemailer@latest",
+				"@types/react@latest",
+				"@types/react-dom@latest",
+				"eslint@latest",
+				"eslint-config-next@latest",
+				"tailwindcss@latest",
+				"tw-animate-css@latest",
+				"typescript@latest"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Upgrade runtime dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"next@latest",
+				"react@latest",
+				"react-dom@latest",
+				"@radix-ui/react-accordion@latest",
+				"@radix-ui/react-slot@latest",
+				"framer-motion@latest",
+				"lucide-react@latest",
+				"motion@latest",
+				"next-themes@latest",
+				"nodemailer@latest",
+				"react-hook-form@latest",
+				"react-tooltip@latest",
+				"tailwind-merge@latest",
+				"class-variance-authority@latest",
+				"clsx@latest"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Stop dev server",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"-e",
+				"const cp=require('child_process'); const out=cp.execSync('netstat -ano',{encoding:'utf8'}); const pids=[...new Set(out.split(/\\r?\\n/).filter(x=>/LISTENING/.test(x)&&/:3000\\s/.test(x)).map(x=>x.trim().split(/\\s+/).pop()).filter(Boolean))]; for(const pid of pids){try{process.kill(Number(pid),'SIGTERM')}catch{}}; console.log(pids.length?'Stopped PID(s): '+pids.join(', '):'No process found on port 3000')"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Free port 3000",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"kill-port",
+				"3000"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Upgrade runtime dependencies clean",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"next@latest",
+				"react@latest",
+				"react-dom@latest",
+				"@radix-ui/react-accordion@latest",
+				"@radix-ui/react-slot@latest",
+				"framer-motion@latest",
+				"lucide-react@latest",
+				"motion@latest",
+				"next-themes@latest",
+				"nodemailer@latest",
+				"react-hook-form@latest",
+				"react-tooltip@latest",
+				"tailwind-merge@latest",
+				"class-variance-authority@latest",
+				"clsx@latest"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Clean node_modules",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"rimraf",
+				"node_modules"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Clean node_modules yes",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"exec",
+				"--yes",
+				"rimraf",
+				"--",
+				"node_modules"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Install latest dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"next@latest",
+				"react@latest",
+				"react-dom@latest",
+				"@radix-ui/react-accordion@latest",
+				"@radix-ui/react-slot@latest",
+				"class-variance-authority@latest",
+				"clsx@latest",
+				"framer-motion@latest",
+				"lucide-react@latest",
+				"motion@latest",
+				"next-themes@latest",
+				"nodemailer@latest",
+				"react-hook-form@latest",
+				"react-tooltip@latest",
+				"tailwind-merge@latest",
+				"--save"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Install latest development tools",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"--save-dev",
+				"@eslint/eslintrc@latest",
+				"@tailwindcss/postcss@latest",
+				"@types/node@latest",
+				"@types/nodemailer@latest",
+				"@types/react@latest",
+				"@types/react-dom@latest",
+				"eslint@latest",
+				"eslint-config-next@latest",
+				"tailwindcss@latest",
+				"tw-animate-css@latest",
+				"typescript@latest"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Free port for reinstall",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"kill-port",
+				"3000"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Clean dependencies for final install",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"exec",
+				"--yes",
+				"rimraf",
+				"--",
+				"node_modules"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Perform clean latest install",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"next@latest",
+				"react@latest",
+				"react-dom@latest",
+				"@radix-ui/react-accordion@latest",
+				"@radix-ui/react-slot@latest",
+				"class-variance-authority@latest",
+				"clsx@latest",
+				"framer-motion@latest",
+				"lucide-react@latest",
+				"motion@latest",
+				"next-themes@latest",
+				"nodemailer@latest",
+				"react-hook-form@latest",
+				"react-tooltip@latest",
+				"tailwind-merge@latest",
+				"--save",
+				"--save-exact"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Install compatible latest toolchain",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run lint after upgrade",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			]
+		},
+		{
+			"label": "Run upgraded lint",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			]
+		},
+		{
+			"label": "Check final outdated dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"outdated"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Build upgraded app",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "Re-run lint after React fix",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			]
+		},
+		{
+			"label": "Audit dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"audit",
+				"--omit=dev"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Re-run production build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "Check remaining outdated packages",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"outdated"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Upgrade ESLint 10",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"--save-dev",
+				"eslint@10.17.0"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Restore compatible dependencies",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Final upgraded lint",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			]
+		},
+		{
+			"label": "Final upgraded build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "Final production audit",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"audit",
+				"--omit=dev"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify upgraded lint",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			]
+		},
+		{
+			"label": "Verify upgraded build",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$tsc"
+			]
+		},
+		{
+			"label": "Final lint pass",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"lint"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$eslint-stylish"
+			]
+		},
+		{
+			"label": "Run upgraded Next.js app",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"isBackground": true,
+			"problemMatcher": []
 		}
 	]
 }

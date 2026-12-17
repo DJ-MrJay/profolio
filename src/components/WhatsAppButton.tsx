@@ -18,8 +18,6 @@ export default function WhatsAppButton() {
 
   useEffect(() => {
     if (pathname === "/") {
-      setIsVisible(false);
-      setIsFooterVisible(false);
       return;
     }
 
@@ -41,8 +39,6 @@ export default function WhatsAppButton() {
     if (pathname === "/") {
       return;
     }
-
-    setIsFooterVisible(false);
 
     const footer = document.querySelector("footer");
     if (!footer) {
